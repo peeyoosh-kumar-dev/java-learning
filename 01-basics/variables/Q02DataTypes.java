@@ -1,3 +1,4 @@
+// Q2. Q02DataTypes
 // Create one variable each of type int, double, char, boolean and String, then print them.
 
 public class Q02DataTypes {

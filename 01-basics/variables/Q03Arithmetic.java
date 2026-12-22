@@ -1,38 +1,30 @@
+// Q3. Q03Arithmetic
 // Store two numbers and print their sum, difference, product, quotient and remainder.
 
 public class Q03Arithmetic {
     public static void main(String[] args) {
-        double num1 = 24;
-        double num2 = 4;
-        double sum = num1 + num2;
-        double difference = num1 - num2;
-        double product = num1 * num2;
-        double quotient = num1 / num2;
-        double remainder = num1 % num2;
-        System.out.println("Sum of " + num1 + " and " + num2 + " = " + sum);
-        System.out.println("Difference between " + num1 + " and " + num2 + " = " + difference);
-        System.out.println("Product of " + num1 + " and " + num2 + " = " + product);
-        System.out.println("Quotient of " + num1 + " and " + num2 + " = " + quotient);
-        System.out.println("Remainder of " + num1 + " and " + num2 + " = " + remainder);
+        int firstNumber = 17;
+        int secondNumber = 5;
 
-        int a = 17;
-        int b = 5;
-        System.out.println("int Quotient = " + (a / b));
-        System.out.println("int Remainder = " + (a % b));
+        int sum = firstNumber + secondNumber;
+        int difference = firstNumber - secondNumber;
+        int product = firstNumber * secondNumber;
+        int quotient = firstNumber / secondNumber;
+        int remainder = firstNumber % secondNumber;
+        double exactQuotient = (double) firstNumber / secondNumber;
 
-        double c = 17;
-        double d = 5;
-        System.out.println("double Quotient = " + (c / d));
-        System.out.println("double Remainder = " + (c % d));
+        System.out.println("Sum of " + firstNumber + " and " + secondNumber + " = " + sum);
+        System.out.println("Difference between " + firstNumber + " and " + secondNumber + " = " + difference);
+        System.out.println("Product of " + firstNumber + " and " + secondNumber + " = " + product);
+        System.out.println("Quotient of " + firstNumber + " and " + secondNumber + " = " + quotient);
+        System.out.println("Remainder of " + firstNumber + " and " + secondNumber + " = " + remainder);
+        System.out.println("Exact quotient of " + firstNumber + " and " + secondNumber + " = " + exactQuotient);
     }
 }
 // Output
-// Sum of 24.0 and 4.0 = 28.0
-// Difference between 24.0 and 4.0 = 20.0
-// Product of 24.0 and 4.0 = 96.0
-// Quotient of 24.0 and 4.0 = 6.0
-// Remainder of 24.0 and 4.0 = 0.0
-// int Quotient = 3
-// int Remainder = 2
-// double Quotient = 3.4
-// double Remainder = 2.0
+// Sum of 17 and 5 = 22
+// Difference between 17 and 5 = 12
+// Product of 17 and 5 = 85
+// Quotient of 17 and 5 = 3
+// Remainder of 17 and 5 = 2
+// Exact quotient of 17 and 5 = 3.4
