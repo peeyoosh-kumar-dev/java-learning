@@ -3,12 +3,12 @@
 
 public class Q04ChangeValue {
     public static void main(String[] args) {
-        int variable = 34;
-        System.out.println("Value before change = " + variable);
-        variable = -44;
-        System.out.println("Value after change = " + variable);
+        int score = 34;
+        System.out.println("Value before change = " + score);
+        score = 23;
+        System.out.println("Value after change = " + score);
     }
 }
 // Output
 // Value before change = 34
-// Value after change = -44
+// Value after change = 23

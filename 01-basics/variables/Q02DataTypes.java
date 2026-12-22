@@ -3,21 +3,21 @@
 
 public class Q02DataTypes {
     public static void main(String[] args) {
-        int age = 23;
+        int age = 24;
         double price = 43.21;
         char grade = 'A';
-        boolean isHacked = true;
+        boolean isStudent = true;
         String name = "Peeyoosh";
         System.out.println("Age = " + age);
         System.out.println("Price = " + price);
         System.out.println("Grade = " + grade);
-        System.out.println("Computer is hacked = " + isHacked);
+        System.out.println("Peeyoosh is student = " + isStudent);
         System.out.println("Name = " + name);
     }
 }
 // Output
-// Age = 23
+// Age = 24
 // Price = 43.21
 // Grade = A
-// Computer is hacked = true
+// Peeyoosh is student = true
 // Name = Peeyoosh
