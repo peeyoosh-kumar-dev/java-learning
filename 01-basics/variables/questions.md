@@ -37,19 +37,19 @@
 - [x] Swap two numbers without a third variable.
 
 ### Q13. `Q13TimeConverter`
-- [ ] Convert a number of seconds into hours, minutes and seconds.
+- [x] Convert a number of seconds into hours, minutes and seconds.
 
 ### Q14. `Q14SimpleInterest`
-- [ ] Calculate simple interest from principal, rate and time.
+- [x] Calculate simple interest from principal, rate and time.
 
 ### Q15. `Q15Division`
-- [ ] Predict the output of `10 / 3`, `10 / 3.0` and `10 % 3`, then run it and explain the results.
+- [x] Predict the output of `10 / 3`, `10 / 3.0` and `10 % 3`, then run it and explain the results.
 
 ### Q16. `Q16TypeRanges`
-- [ ] Declare `byte`, `short`, `long` and `float` variables and print their minimum and maximum values.
+- [x] Declare `byte`, `short`, `long` and `float` variables and print their minimum and maximum values.
 
 ### Q17. `Q17TypeCasting`
-- [ ] Convert an `int` to `double`, then a `double` to `int`. What gets lost?
+- [x] Convert an `int` to `double`, then a `double` to `int`. What gets lost?
 
 ### Q18. `Q18Overflow`
 - [ ] Add 1 to `Integer.MAX_VALUE` and explain the result.
