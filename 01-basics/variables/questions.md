@@ -52,27 +52,25 @@
 - [x] Convert an `int` to `double`, then a `double` to `int`. What gets lost?
 
 ### Q18. `Q18Overflow`
-- [ ] Add 1 to `Integer.MAX_VALUE` and explain the result.
+- [x] Add 1 to `Integer.MAX_VALUE` and explain the result.
 
 ### Q19. `Q19IncrementDemo`
-- [ ] Show the difference between `x++` and `++x`.
+- [x] Show the difference between `x++` and `++x`.
 
 ### Q20. `Q20CompoundAssignment`
-- [ ] Use `+=`, `-=`, `*=`, `/=` and `%=` on a number.
+- [x] Use `+=`, `-=`, `*=`, `/=` and `%=` on a number.
 
 ### Q21. `Q21Scope`
-- [ ] Declare a variable inside `{ }` and try to use it outside. Why does it fail?
+- [x] Declare a variable inside `{ }` and try to use it outside. Why does it fail?
 
 ### Q22. `Q22VarKeyword`
-- [ ] Use `var` to declare three variables. When is it not allowed?
+- [x] Use `var` to declare three variables. When is it not allowed?
 
 ### Q23. `Q23CharMath`
-- [ ] Add 1 to the `char` 'A', then print it as a number and as a letter.
+- [x] Add 1 to the `char` 'A', then print it as a number and as a letter.
 
 ### Q24. `Q24StringConversion`
-- [ ] Convert the text "25" to an `int`, and a number back to a `String`.
+- [x] Convert the text "25" to an `int`, and a number back to a `String`.
 
 ### Q25. `Q25NamingRules`
-- [ ] Try a few variable names, including invalid ones, and note the naming rules.
- 
- 
+- [x] Try a few variable names, including invalid ones, and note the naming rules.
