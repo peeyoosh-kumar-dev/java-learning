@@ -17,7 +17,7 @@ public class Q02EvenOdd {
             if (number % 2 == 0) {
                 System.out.println(number + " is Even.");
             } else {
-                System.out.println(number + " is Odd");
+                System.out.println(number + " is Odd.");
             }
         }
         scanner.close();
@@ -25,7 +25,7 @@ public class Q02EvenOdd {
 }
 // Output 1
 // Enter the integer = 35
-// 35 is Odd
+// 35 is Odd.
 
 // Output 2
 // Enter the integer = -56
