@@ -1,19 +1,19 @@
 # Conditions: Practice Questions
 
 ### Q1. `Q01AgeCheck`
-- [ ] Take a user's age as input. Print "Adult" if it is 18 or more, otherwise print "Minor" (`if` and `else`).
+- [x] Take a user's age as input. Print "Adult" if it is 18 or more, otherwise print "Minor" (`if` and `else`).
 
 ### Q2. `Q02EvenOdd`
-- [ ] Take an integer as input and print whether it is even or odd.
+- [x] Take an integer as input and print whether it is even or odd.
 
 ### Q3. `Q03PositiveNegative`
-- [ ] Take a number as input and print whether it is positive, negative or zero (`if`, `else if`, `else`).
+- [x] Take a number as input and print whether it is positive, negative or zero (`if`, `else if`, `else`).
 
 ### Q4. `Q04LargestOfTwo`
-- [ ] Take two numbers as input and print the larger one. Handle the case when they are equal.
+- [x] Take two numbers as input and print the larger one. Handle the case when they are equal.
 
 ### Q5. `Q05LargestOfThree`
-- [ ] Take three numbers as input and print the largest using `if` and `else if`.
+- [x] Take three numbers as input and print the largest using `if` and `else if`.
 
 ### Q6. `Q06GradeCalculator`
 - [ ] Take marks (0 to 100) as input and print the grade: 90+ is A, 80+ is B, 70+ is C, 60+ is D, below 60 is F. Think about the order of conditions.
