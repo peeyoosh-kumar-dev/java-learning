@@ -16,19 +16,19 @@
 - [x] Take three numbers as input and print the largest using `if` and `else if`.
 
 ### Q6. `Q06GradeCalculator`
-- [ ] Take marks (0 to 100) as input and print the grade: 90+ is A, 80+ is B, 70+ is C, 60+ is D, below 60 is F. Think about the order of conditions.
+- [x] Take marks (0 to 100) as input and print the grade: 90+ is A, 80+ is B, 70+ is C, 60+ is D, below 60 is F. Think about the order of conditions.
 
 ### Q7. `Q07InvalidMarks`
-- [ ] Extend Q06: if marks are below 0 or above 100, print "Invalid marks" using `||`.
+- [x] Extend Q06: if marks are below 0 or above 100, print "Invalid marks" using `||`.
 
 ### Q8. `Q08VotingEligibility`
-- [ ] Take age and citizenship (`true` or `false`) as input. Print "Eligible" only if the person is 18 or more **and** a citizen (`&&`).
+- [x] Take age and citizenship (`true` or `false`) as input. Print "Eligible" only if the person is 18 or more **and** a citizen (`&&`).
 
 ### Q9. `Q09LeapYear`
-- [ ] Take a year as input and check if it is a leap year. Use `%`, `&&` and `||` together.
+- [x] Take a year as input and check if it is a leap year. Use `%`, `&&` and `||` together.
 
 ### Q10. `Q10VowelOrConsonant`
-- [ ] Take a letter as input and print whether it is a vowel or a consonant. Handle both upper and lower case.
+- [x] Take a letter as input and print whether it is a vowel or a consonant. Handle both upper and lower case.
 
 ### Q11. `Q11DivisibleBy`
 - [ ] Take a number as input and check if it is divisible by both 3 and 5, only 3, only 5, or neither.
