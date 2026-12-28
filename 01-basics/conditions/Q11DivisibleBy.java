@@ -8,13 +8,11 @@ public class Q11DivisibleBy {
         Scanner scanner = new Scanner(System.in);
 
         System.out.print("Enter the number = ");
-
         if (!scanner.hasNextInt()) {
             System.out.println("Invalid Input! Enter whole numbers.");
             scanner.close();
             return;
         }
-
         int number = scanner.nextInt();
 
         if (number % 3 == 0 && number % 5 == 0) {

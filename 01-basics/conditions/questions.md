@@ -31,7 +31,7 @@
 - [x] Take a letter as input and print whether it is a vowel or a consonant. Handle both upper and lower case.
 
 ### Q11. `Q11DivisibleBy`
-- [ ] Take a number as input and check if it is divisible by both 3 and 5, only 3, only 5, or neither.
+- [x] Take a number as input and check if it is divisible by both 3 and 5, only 3, only 5, or neither.
 
 ### Q12. `Q12NestedIf`
 - [ ] Take a number as input. If it is positive, check inside if it is even or odd (nested `if`). If not positive, print "Not positive".
