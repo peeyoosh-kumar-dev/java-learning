@@ -46,10 +46,10 @@
 - [x] Take a word as input and check if it equals "Java", ignoring case (`equalsIgnoreCase`).
 
 ### Q16. `Q16AssignVsEquals`
-- [ ] Write `if (x = 5)` by mistake and read the compiler error. Then fix it with `==`. Why does Java reject this, but some other languages allow it?
+- [x] Write `if (x = 5)` by mistake and read the compiler error. Then fix it with `==`. Why does Java reject this, but some other languages allow it?
 
 ### Q17. `Q17ShortCircuit`
-- [ ] Prove that `&&` and `||` short-circuit. Use `a != 0 && 10 / a > 1` with `a = 0` and explain why there is no crash. Then swap the order and see what happens.
+- [x] Prove that `&&` and `||` short-circuit. Use `a != 0 && 10 / a > 1` with `a = 0` and explain why there is no crash. Then swap the order and see what happens.
 
 ### Q18. `Q18NotOperator`
 - [ ] Use `!` to check that a number is **not** in the range 1 to 10.
