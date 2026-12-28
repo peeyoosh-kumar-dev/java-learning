@@ -34,16 +34,16 @@
 - [x] Take a number as input and check if it is divisible by both 3 and 5, only 3, only 5, or neither.
 
 ### Q12. `Q12NestedIf`
-- [ ] Take a number as input. If it is positive, check inside if it is even or odd (nested `if`). If not positive, print "Not positive".
+- [x] Take a number as input. If it is positive, check inside if it is even or odd (nested `if`). If not positive, print "Not positive".
 
 ### Q13. `Q13LoginCheck`
-- [ ] Store a correct username and password in variables. Take both as input and print "Login successful" or "Wrong username or password". Compare strings with `equals()`.
+- [x] Store a correct username and password in variables. Take both as input and print "Login successful" or "Wrong username or password". Compare strings with `equals()`.
 
 ### Q14. `Q14StringEquals`
-- [ ] Compare two `String` values using `==` and using `equals()`. Create them with `new String("hi")` to see the difference, and explain why `==` can be wrong.
+- [x] Compare two `String` values using `==` and using `equals()`. Create them with `new String("hi")` to see the difference, and explain why `==` can be wrong.
 
 ### Q15. `Q15IgnoreCase`
-- [ ] Take a word as input and check if it equals "Java", ignoring case (`equalsIgnoreCase`).
+- [x] Take a word as input and check if it equals "Java", ignoring case (`equalsIgnoreCase`).
 
 ### Q16. `Q16AssignVsEquals`
 - [ ] Write `if (x = 5)` by mistake and read the compiler error. Then fix it with `==`. Why does Java reject this, but some other languages allow it?
