@@ -52,13 +52,13 @@
 - [x] Prove that `&&` and `||` short-circuit. Use `a != 0 && 10 / a > 1` with `a = 0` and explain why there is no crash. Then swap the order and see what happens.
 
 ### Q18. `Q18NotOperator`
-- [ ] Use `!` to check that a number is **not** in the range 1 to 10.
+- [x] Use `!` to check that a number is **not** in the range 1 to 10.
 
 ### Q19. `Q19TriangleType`
-- [ ] Take three sides as input. Print equilateral, isosceles or scalene. Check first whether they can form a triangle (sum of any two sides is greater than the third).
+- [x] Take three sides as input. Print equilateral, isosceles or scalene. Check first whether they can form a triangle (sum of any two sides is greater than the third).
 
 ### Q20. `Q20SwitchDay`
-- [ ] Take a number from 1 to 7 as input and print the day name using an old-style `switch` with `break`. Use `default` for invalid numbers.
+- [x] Take a number from 1 to 7 as input and print the day name using an old-style `switch` with `break`. Use `default` for invalid numbers.
 
 ### Q21. `Q21SwitchFallthrough`
 - [ ] Remove one `break` from your switch in Q20 and see what happens. Explain fall-through. Then use it on purpose to print "Weekday" for 1 to 5 and "Weekend" for 6 and 7.
