@@ -61,13 +61,13 @@
 - [x] Take a number from 1 to 7 as input and print the day name using an old-style `switch` with `break`. Use `default` for invalid numbers.
 
 ### Q21. `Q21SwitchFallthrough`
-- [ ] Remove one `break` from your switch in Q20 and see what happens. Explain fall-through. Then use it on purpose to print "Weekday" for 1 to 5 and "Weekend" for 6 and 7.
+- [x] Remove one `break` from your switch in Q20 and see what happens. Explain fall-through. Then use it on purpose to print "Weekday" for 1 to 5 and "Weekend" for 6 and 7.
 
 ### Q22. `Q22SwitchString`
-- [ ] Take a command as input ("start", "stop" or "pause") and print a message for each, using `switch` on a `String`.
+- [x] Take a command as input ("start", "stop" or "pause") and print a message for each, using `switch` on a `String`.
 
 ### Q23. `Q23SimpleCalculator`
-- [ ] Take two numbers and an operator (`+`, `-`, `*`, `/`) as input and print the result using `switch` on a `char`. Handle division by zero.
+- [x] Take two numbers and an operator (`+`, `-`, `*`, `/`) as input and print the result using `switch` on a `char`. Handle division by zero.
 
 ### Q24. `Q24SwitchArrow`
 - [ ] Rewrite Q20 using the new arrow syntax (`case 1 -> ...`). What is different from the old style?
